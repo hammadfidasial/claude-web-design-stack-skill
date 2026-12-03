@@ -1,3 +1,7 @@
+<a href="https://hammadfidasial.github.io/">
+  <img src="https://raw.githubusercontent.com/hammadfidasial/hammadfidasial/main/assets/editorial/profile-official-site.svg" width="100%" alt="Hammad Hussain’s portfolio">
+</a>
+
 # Claude Web Design Stack
 
 Build a website with Claude Code and check the result in a real browser.
